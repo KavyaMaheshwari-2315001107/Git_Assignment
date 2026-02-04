@@ -15,3 +15,6 @@ This line is added in conflict branch.
 This line is added in master branch.
 
 This line is added in conflict branch.
+
+This line is added for stash example.
+
